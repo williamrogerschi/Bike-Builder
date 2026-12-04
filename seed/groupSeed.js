@@ -41,7 +41,7 @@ const groupSeed = async () => {
 					'Brings Di2 performance, 12-speed wireless shifting for riders seeking reliability',
 				material: [aluminum._id],
 				image:
-					'https://escapecollective.com/wp-content/uploads/2023/08/Shimano-105-12-speed-mechanical-R7100.jpg',
+					'https://c02.purpledshub.com/uploads/sites/39/2022/06/Shimano-105-Di2-images-white-background0009-494c207.jpg?webp=1&w=1200',
 				level: [intermediate._id],
 				price: '$1100',
 			},

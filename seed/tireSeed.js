@@ -36,7 +36,7 @@ const tireSeed = async () => {
 				brand: 'Continental',
 				description: `Lighter, faster and with stronger sidewalls. Ride faster, more comfortable, and with increased puncture protection.`,
 				image:
-					'https://www.continental-tires.com/content/dam/conti-tires-cms/continental/b2c/products/bicycle-tires/Continental_Grand-Prix-5000_ProductPicture_30.png/jcr:content/renditions/950x950.png',
+					'https://www.continental-tires.com/adobe/dynamicmedia/deliver/dm-aid--5307a5c4-7fef-468d-bacf-bd3a32ab8d12/Continental_Grand_Prix_5000_S_TR_ProductPicture_30.webp?preferwebp=true&quality=85&width=950',
 				color: 'Black',
 				level: [intermediate._id],
 				price: '$70',

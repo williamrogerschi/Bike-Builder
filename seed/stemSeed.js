@@ -60,7 +60,7 @@ const stemSeed = async () => {
 				description: `No.7 Stems offer a refined, classic look to match all Whisky cockpit items.`,
 				material: [aluminum._id],
 				image:
-					'https://www.worldwidecyclery.com/cdn/shop/products/SM7912-01_729d736d-db5d-42f0-aef0-12c874db907c_x1024.jpg?v=1674958714',
+					'https://cdn.shopify.com/s/files/1/0349/7357/files/SM7912.jpg?v=1730321872',
 				level: [entry._id],
 				price: '$45',
 			},

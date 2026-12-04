@@ -31,7 +31,7 @@ const frameSeed = async () => {
 				color: 'Cool Grey/Chameleon Eyris',
 				material: [carbon._id],
 				image:
-					'https://ibkbike.vtexassets.com/arquivos/ids/990601/77224-02_AETHOS-SW-FRMSET-CLY-PDRNDGO-CMLNLPS_HERO.jpg?v=638321540913630000',
+					'https://resources.specialized.com/image/77223-02_AETHOS-SW-FRMSET-OIL-GRNT-DPLAKEMET_HERO-SQUARE?q=75&bg=f1f1f1&w=800&h=800',
 				level: [pro._id],
 				price: '$5500',
 			},

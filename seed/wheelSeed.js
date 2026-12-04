@@ -18,7 +18,7 @@ const wheelSeed = async () => {
 				description:
 					'Striking the ultimate balance between weight savings, stability, aerodynamics, and rolling efficiency, the SES 6.7 defines Real-World Fast and raises the bar for modern aero wheel performance. Grams of rim, versus grams of drag, make the SES 6.7 the outright fastest wheel on the road.',
 				image:
-					'https://enve.com/cdn/shop/products/ENVE_SES_67_Hero3-2400x0-c-default.png?v=1683742075&width=1800',
+					'https://content.westbrookcycles.co.uk/large/c7b79ae0_en1000672003311008_1.jpg',
 				material: [carbon._id],
 				level: [pro._id],
 				price: '$2850',

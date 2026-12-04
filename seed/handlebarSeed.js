@@ -60,7 +60,7 @@ const handlebarSeed = async () => {
 				description: `Effortlessly combines speed and comfort for gravel and road riding with a 12° flare, offering a natural hand position. The 44cm bar weighs 314g for high-performance efforts.`,
 				material: [aluminum._id],
 				image:
-					'https://www.salsacycles.com/assets/salsa-cowbell-bar-HB8260-1920x720.jpg',
+					'https://cdn.shopify.com/s/files/1/0912/4973/8003/files/salsa-cowbell-drop-handlebar-black-HB8263.png?v=1738007745',
 				level: [entry._id],
 				price: '$58',
 			},

@@ -60,7 +60,7 @@ const seatpostSeed = async () => {
 				description: `The Guide Seatpost is designed to blend into the background; just like a good seatpost should. Strong, reliable, and always just where you left it.`,
 				material: [aluminum._id],
 				image:
-					'https://www.salsacycles.com/assets/salsa-guide-seatpost-ST8852-1920x720.jpg',
+					'https://www.universalcycles.com/images/products/large/94222.jpg',
 				level: [entry._id],
 				price: '$50',
 			},

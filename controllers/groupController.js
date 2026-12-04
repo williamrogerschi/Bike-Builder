@@ -37,7 +37,7 @@ const createNewGroup = async (req, res) => {
 const updateGroup = async (req, res) => {
 	try {
 		const id = req.params.id
-		const group = await group.findByIdAndUpdate(id, req.body, { new: true })
+		const group = await Group.findByIdAndUpdate(id, req.body, { new: true }) // was lowercase `group`, which crashed every groupset update
 		if (group) {
 			return res.status(200).json(group)
 		}
