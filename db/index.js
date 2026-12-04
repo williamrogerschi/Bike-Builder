@@ -1,32 +1,20 @@
-// const mongoose = require('mongoose')
-// mongoose
-//     .connect('mongodb://127.0.0.1:27017/bikeDatabase')
-//     .then(() => {
-//         console.log('Successfully connected to MongoDB.')
-//     })
-//     .catch(e => {
-//         console.error('Connection error', e.message)
-//     })
-// const db = mongoose.connection
-// module.exports = db
-
-
-// heroku buildpacks:set heroku/nodejs
-
-
 const mongoose = require('mongoose')
+const dns = require('node:dns')
 
+// mongodb+srv:// needs an SRV DNS lookup, and Node on Windows often gets that refused
+// by home routers/ISP DNS (querySrv ECONNREFUSED). Public resolvers answer it fine.
+dns.setServers(['1.1.1.1', '8.8.8.8'])
+
+// Connection string comes from the MONGODB_URI env var:
+// locally from .env (see .env.example), on Render from the service's Environment tab.
+// Never hardcode it here: this repo is public.
 const connectDB = async () => {
+  const uri = process.env.MONGODB_URI
+  if (!uri) throw new Error('MONGODB_URI is not set (add it to .env locally, or to Render env vars)')
+
   try {
-    const dbName = 'bikeDatabase'
-    const uri = `mongodb+srv://williamrogerschi:Jukath00n1990!@bike-labs.vjfh7uc.mongodb.net/${dbName}?retryWrites=true&w=majority`
-
-    await mongoose.connect(uri, {
-      useNewUrlParser: true,
-      useUnifiedTopology: true,
-    })
+    await mongoose.connect(uri, { dbName: 'bikeDatabase' })
     console.log('Successfully connected to MongoDB.')
-
     return mongoose.connection
   } catch (error) {
     console.error('Connection error', error.message)
