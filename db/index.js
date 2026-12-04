@@ -9,8 +9,14 @@ dns.setServers(['1.1.1.1', '8.8.8.8'])
 // locally from .env (see .env.example), on Render from the service's Environment tab.
 // Never hardcode it here: this repo is public.
 const connectDB = async () => {
-  const uri = process.env.MONGODB_URI
+  // forgiving about paste mistakes: stray spaces/newlines, quotes, or a copied "MONGODB_URI=" prefix
+  const uri = (process.env.MONGODB_URI || '')
+    .trim()
+    .replace(/^MONGODB_URI\s*=\s*/, '')
+    .replace(/^['"]|['"]$/g, '')
+    .trim()
   if (!uri) throw new Error('MONGODB_URI is not set (add it to .env locally, or to Render env vars)')
+  console.log('MONGODB_URI starts with:', JSON.stringify(uri.slice(0, 14))) // scheme only, no password
 
   try {
     await mongoose.connect(uri, { dbName: 'bikeDatabase' })
